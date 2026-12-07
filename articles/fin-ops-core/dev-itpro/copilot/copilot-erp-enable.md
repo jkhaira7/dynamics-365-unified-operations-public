@@ -52,6 +52,11 @@ Do this step in the Microsoft 365 admin center. It controls which users can use 
 
 ## Turn on the feature in finance and operations apps
 
+For this feature, the *preview* and *Frontier* labels refer to the same prerelease experience. The preview restrictions described in this article apply to both labels.
+
+> [!IMPORTANT]
+> Enabling **M365 Copilot Chat** allows users to interact with Microsoft 365 Copilot from Dynamics 365 finance and operations apps. Customer data shared through these interactions is subject to the applicable Microsoft 365 terms and data residency commitments in the [Product Terms](https://www.microsoft.com/licensing/terms/) and the [Microsoft Products and Services Data Protection Addendum (DPA)](https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA). Review the disclosure in **Feature management** before you enable the feature.
+
 1. In finance and operations apps, go to **System administration** > **Workspaces** > **Feature management**.
 2. If you don't see the feature, select **Check for updates**.
 3. Search for **M365 Copilot Chat**.
